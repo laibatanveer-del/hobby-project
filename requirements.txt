@@ -1,5 +1,13 @@
-chromadb==1.5.9
-onnxruntime==1.23.2
+chromadb #==1.5.9
+onnxruntime #==1.23.2
 python-dotenv
 pypdf
 openai
+
+langchain
+langchain-core
+langchain-ollama
+langchain-community
+pymupdf
+langchain-text-splitters
+langchain_chroma
