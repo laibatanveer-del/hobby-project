@@ -12,6 +12,9 @@ from langchain.tools import tool
 from pathlib import Path
 import hashlib
 
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # --------------------------------------------------
 # CONFIGURATION
@@ -283,9 +286,9 @@ rag_chain = (
 
 # query = "What takes most time in doing makeup?"
 # query = "What type of foundation suits better on oily skin?"
-# query = "How elderly women should do makeup to look younger?"
+query = "How elderly women should do makeup to look younger?"
 # query = "Tell me a technique to do eyemakeup to make eyes look bigger."
-query = "What to make sure while doing nude lips?"
+# query = "What to make sure while doing nude lips?"
 response = rag_chain.invoke(query)
 
 
